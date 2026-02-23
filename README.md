@@ -3,7 +3,7 @@
 This is a browser-based sketchpad project built as part of The Odin Project curriculum.
 
 ## 🚀 Live Demo
-(If using GitHub Pages, add your link here)
+https://sayalikale318.github.io/Etch-a-Sketch/
 
 ## 📌 Project Description
 
@@ -41,19 +41,6 @@ etch-a-sketch/
 - Flexbox layout
 - Clearing and regenerating elements
 - Working with Git and GitHub
-
-## 🌍 Deployment (GitHub Pages)
-
-To deploy:
-
-1. Go to repository **Settings**
-2. Click **Pages**
-3. Select **Deploy from branch**
-4. Choose `main` branch and `/root`
-5. Save
-
-Your project will be available at:
-https://sayalikale318.github.io/Etch-a-Sketch/
 
 ## 🔧 How to Run
 
